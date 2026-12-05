@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "removed": [
   {
    "name": "Feedly",
@@ -386,128 +386,92 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "StarPlayrX",
-   "url": "https://testflight.apple.com/join/Ecz0xXvf",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "The Thorn Crown: Tower Defense",
-   "url": "https://testflight.apple.com/join/EddzMBp6",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "UniFi Protect",
-   "url": "https://testflight.apple.com/join/EkFJsGvX",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "shawun2026/fwd-rex-webhtv",
-   "url": "https://raw.githubusercontent.com/caiwenjie17-a11y/fwd-rex-webhtv/main/vod_lite.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Alexandr-Paleev/CloudStorageApp-Ionic",
-   "url": "https://github.com/Alexandr-Paleev/CloudStorageApp-Ionic/releases",
+   "name": "bokic/ezp2019",
+   "url": "https://github.com/bokic/ezp2019/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "stcksmsh/overgrown",
-   "url": "https://github.com/stcksmsh/overgrown/releases",
+   "name": "Thuvee416/Noetaker",
+   "url": "https://github.com/Thuvee416/Noetaker/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "MhamzaM/MhamzaM.github.io",
-   "url": "https://github.com/MhamzaM/MhamzaM.github.io/releases",
+   "name": "surajit20107/mod-apk",
+   "url": "https://github.com/surajit20107/mod-apk/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "echovaultstudio/Siansa",
-   "url": "https://github.com/echovaultstudio/Siansa/releases",
+   "name": "oxisoft/fdroid-kit",
+   "url": "https://github.com/oxisoft/fdroid-kit/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "kirill-markin/flashcards-open-source-app",
-   "url": "https://github.com/kirill-markin/flashcards-open-source-app/releases",
+   "name": "steve-linux/Tennis-Score-Manager",
+   "url": "https://github.com/steve-linux/Tennis-Score-Manager/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "Digaro24-ux/DIVINE-IDM",
-   "url": "https://github.com/Digaro24-ux/DIVINE-IDM/releases",
+   "name": "f-droid/privileged-extension",
+   "url": "https://github.com/f-droid/privileged-extension/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "MediaVerseStudio/MediaVerse-Studio",
-   "url": "https://github.com/MediaVerseStudio/MediaVerse-Studio/releases",
+   "name": "Cosm1cBug/melodixx",
+   "url": "https://github.com/Cosm1cBug/melodixx/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "AegirAexx/icelandic-keyboard-layout-android",
-   "url": "https://github.com/AegirAexx/icelandic-keyboard-layout-android/releases",
+   "name": "CassiaFa/CalEvent",
+   "url": "https://github.com/CassiaFa/CalEvent/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "pronzzz/awesome-android-foss",
-   "url": "https://github.com/pronzzz/awesome-android-foss/releases",
+   "name": "d33mobile/treningi-fdroid",
+   "url": "https://github.com/d33mobile/treningi-fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "M1ztick/insertabot-android",
-   "url": "https://github.com/M1ztick/insertabot-android/releases",
+   "name": "AngeloGCapra/home-maiden-fdroid",
+   "url": "https://github.com/AngeloGCapra/home-maiden-fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "GitKama/AppTide",
-   "url": "https://github.com/GitKama/AppTide/releases",
+   "name": "Iverlein/Zanshin_Calendar",
+   "url": "https://github.com/Iverlein/Zanshin_Calendar/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "D3SOX/awesome-software",
-   "url": "https://github.com/D3SOX/awesome-software/releases",
+   "name": "jerahsiegal-source/yappr",
+   "url": "https://github.com/jerahsiegal-source/yappr/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "kristiangl/OpenArchBIM",
-   "url": "https://github.com/kristiangl/OpenArchBIM/releases",
+   "name": "AntonyGarand/fdroid",
+   "url": "https://github.com/AntonyGarand/fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "gorkemguler/MetaScout",
-   "url": "https://github.com/gorkemguler/MetaScout/releases",
+   "name": "RogerioDoCarmo/react-native-fdroid-publish",
+   "url": "https://github.com/RogerioDoCarmo/react-native-fdroid-publish/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "TatshSiow/Winderust",
-   "url": "https://github.com/TatshSiow/Winderust/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "frankShan001/CutVoke",
-   "url": "https://github.com/frankShan001/CutVoke/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "Vasicica/CoMic",
-   "url": "https://github.com/Vasicica/CoMic/releases",
+   "name": "K3NOXOFFICIAL/shizuku-fdroid-repo",
+   "url": "https://github.com/K3NOXOFFICIAL/shizuku-fdroid-repo/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -704,5 +668,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-05T07:24:42.531Z"
+ "updatedAt": "2026-12-05T20:31:21.705Z"
 }
