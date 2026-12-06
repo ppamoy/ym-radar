@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "removed": [
   {
    "name": "Feedly",
@@ -380,26 +380,56 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Documents by Readdle",
-   "url": "https://testflight.apple.com/join/EOPEVoDA",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "womomo8/IPTV-Direct",
-   "url": "https://raw.githubusercontent.com/womomo8/IPTV-Direct/main/output/iptv.m3u",
+   "name": "m3u-iptv/live",
+   "url": "https://github.com/m3u-iptv/live",
    "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "iprtl/m3u",
-   "url": "https://github.com/iprtl/m3u/raw/live/Pluto.m3u",
-   "slug": "live",
+   "name": "Edsel-Rahimi/YUEL",
+   "url": "https://edsel-rahimi.github.io/YUEL/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "NatSchooler/free-podcast-editor",
-   "url": "https://github.com/NatSchooler/free-podcast-editor/releases",
+   "name": "Edsel-Rahimi/Ariston",
+   "url": "https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/gold.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "HotDrify/drifyconfigs",
+   "url": "https://raw.githubusercontent.com/HotDrify/drifyconfigs/refs/heads/master/subscribes/subs.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Open-Source-Windows-Software/.github",
+   "url": "https://github.com/Open-Source-Windows-Software/.github/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "massive-development/openmixer",
+   "url": "https://github.com/massive-development/openmixer/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "TeamNeoUtl/NeoUtl",
+   "url": "https://github.com/TeamNeoUtl/NeoUtl/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "amaisashvili/flosim",
+   "url": "https://github.com/amaisashvili/flosim/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "jeremdevgit/jeremdevgit",
+   "url": "https://github.com/jeremdevgit/jeremdevgit/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -594,7 +624,13 @@
    "url": "https://github.com/galzarachovitz-cyber/clearflow-dist/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "cdnjs/logs",
+   "url": "https://cdnjs.com",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-06T07:11:57.587Z"
+ "updatedAt": "2026-12-06T20:33:48.646Z"
 }
