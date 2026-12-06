@@ -38,12 +38,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Angel Live - tvOS",
-   "url": "https://testflight.apple.com/join/2oZuwSHJ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "AURIGA: Chariot Racing",
    "url": "https://testflight.apple.com/join/2vZxD2HX",
    "slug": "apple",
@@ -112,6 +106,12 @@
   {
    "name": "YACReader",
    "url": "https://testflight.apple.com/join/5zhB7sRP",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "uPic",
+   "url": "https://testflight.apple.com/join/60QsOvQ1",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -236,12 +236,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "和风天气 - 可视化天气 beta",
-   "url": "https://testflight.apple.com/join/9KR0Xx7E",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Slips - Quick Notes",
    "url": "https://testflight.apple.com/join/9QGyahYr",
    "slug": "apple",
@@ -356,6 +350,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Accretion: The Vein",
+   "url": "https://testflight.apple.com/join/Dtc4ZCFu",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
@@ -386,92 +386,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "bokic/ezp2019",
-   "url": "https://github.com/bokic/ezp2019/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "womomo8/IPTV-Direct",
+   "url": "https://raw.githubusercontent.com/womomo8/IPTV-Direct/main/output/iptv.m3u",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Thuvee416/Noetaker",
-   "url": "https://github.com/Thuvee416/Noetaker/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "iprtl/m3u",
+   "url": "https://github.com/iprtl/m3u/raw/live/Pluto.m3u",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "surajit20107/mod-apk",
-   "url": "https://github.com/surajit20107/mod-apk/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "oxisoft/fdroid-kit",
-   "url": "https://github.com/oxisoft/fdroid-kit/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "steve-linux/Tennis-Score-Manager",
-   "url": "https://github.com/steve-linux/Tennis-Score-Manager/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "f-droid/privileged-extension",
-   "url": "https://github.com/f-droid/privileged-extension/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "Cosm1cBug/melodixx",
-   "url": "https://github.com/Cosm1cBug/melodixx/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "CassiaFa/CalEvent",
-   "url": "https://github.com/CassiaFa/CalEvent/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "d33mobile/treningi-fdroid",
-   "url": "https://github.com/d33mobile/treningi-fdroid/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "AngeloGCapra/home-maiden-fdroid",
-   "url": "https://github.com/AngeloGCapra/home-maiden-fdroid/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "Iverlein/Zanshin_Calendar",
-   "url": "https://github.com/Iverlein/Zanshin_Calendar/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "jerahsiegal-source/yappr",
-   "url": "https://github.com/jerahsiegal-source/yappr/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "AntonyGarand/fdroid",
-   "url": "https://github.com/AntonyGarand/fdroid/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "RogerioDoCarmo/react-native-fdroid-publish",
-   "url": "https://github.com/RogerioDoCarmo/react-native-fdroid-publish/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "K3NOXOFFICIAL/shizuku-fdroid-repo",
-   "url": "https://github.com/K3NOXOFFICIAL/shizuku-fdroid-repo/releases",
+   "name": "NatSchooler/free-podcast-editor",
+   "url": "https://github.com/NatSchooler/free-podcast-editor/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -668,5 +596,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-05T20:31:21.705Z"
+ "updatedAt": "2026-12-06T07:11:57.587Z"
 }
