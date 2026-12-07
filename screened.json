@@ -104,6 +104,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "HLSDownloader",
+   "url": "https://testflight.apple.com/join/5yWqNvbx",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "YACReader",
    "url": "https://testflight.apple.com/join/5zhB7sRP",
    "slug": "apple",
@@ -350,12 +356,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Accretion: The Vein",
-   "url": "https://testflight.apple.com/join/Dtc4ZCFu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
@@ -374,62 +374,68 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Plozz Player",
-   "url": "https://testflight.apple.com/join/EKfReNMu",
+   "name": "AppList: Bookmark Favorites",
+   "url": "https://testflight.apple.com/join/DbhMQhzu",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "m3u-iptv/live",
-   "url": "https://github.com/m3u-iptv/live",
+   "name": "Dulus",
+   "url": "https://testflight.apple.com/join/5mH5sY16",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Max4ev1r/iptv-subscription",
+   "url": "https://raw.githubusercontent.com/Max4ev1r/iptv-subscription/main/tv-fast.m3u",
    "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Edsel-Rahimi/YUEL",
-   "url": "https://edsel-rahimi.github.io/YUEL/",
+   "name": "eric-m1p/tivo4k-guide",
+   "url": "https://github.com/eric-m1p/tivo4k-guide",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Shariar-Always/online-tv-streaming-platform",
+   "url": "https://github.com/Shariar-Always/online-tv-streaming-platform",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "fatihmutluu/elv-iptv",
+   "url": "https://github.com/fatihmutluu/elv-iptv",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "PipedreamHQ/pipedream",
+   "url": "https://pipedream.com",
    "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Edsel-Rahimi/Ariston",
-   "url": "https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/gold.txt",
+   "name": "xiuse/ACME-HTML-Web-Browser-Client",
+   "url": "https://acme.xi.to",
+   "slug": "domain",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "lq0408/flclash-subscription",
+   "url": "https://github.com/lq0408/flclash-subscription",
    "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "HotDrify/drifyconfigs",
-   "url": "https://raw.githubusercontent.com/HotDrify/drifyconfigs/refs/heads/master/subscribes/subs.txt",
-   "slug": "node",
+   "name": "X33834/CodePocket",
+   "url": "https://github.com/X33834/CodePocket/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Open-Source-Windows-Software/.github",
-   "url": "https://github.com/Open-Source-Windows-Software/.github/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "massive-development/openmixer",
-   "url": "https://github.com/massive-development/openmixer/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "TeamNeoUtl/NeoUtl",
-   "url": "https://github.com/TeamNeoUtl/NeoUtl/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "amaisashvili/flosim",
-   "url": "https://github.com/amaisashvili/flosim/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "jeremdevgit/jeremdevgit",
-   "url": "https://github.com/jeremdevgit/jeremdevgit/releases",
+   "name": "faizhussain7/Lumen",
+   "url": "https://github.com/faizhussain7/Lumen/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -632,5 +638,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-06T20:33:48.646Z"
+ "updatedAt": "2026-12-07T07:50:19.879Z"
 }
