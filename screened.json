@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "removed": [
   {
    "name": "Feedly",
@@ -112,12 +112,6 @@
   {
    "name": "ReadStreak",
    "url": "https://testflight.apple.com/join/5heMqF9p",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HLSDownloader",
-   "url": "https://testflight.apple.com/join/5yWqNvbx",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -386,15 +380,27 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "NodeHub 订阅 · 新加坡地区",
-   "url": "https://crazygeeky.com/sub/sg.yaml",
-   "slug": "node",
-   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
+   "name": "CoMaps",
+   "url": "https://testflight.apple.com/join/EGSsGRn7",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "FactorCitrus/Juyue",
-   "url": "https://github.com/FactorCitrus/Juyue",
-   "slug": "book",
+   "name": "SixYin 六音源",
+   "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "ikun 源",
+   "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/ikun/latest.js",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Shraddha-Saknure/Scalable-Static-Website-with-S3-Cloudflare-GitHub-Actions",
+   "url": "http://shraddha-photography-site.s3-website-us-east-1.amazonaws.com",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -590,5 +596,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-08T02:01:55.993Z"
+ "updatedAt": "2026-12-08T18:19:59.723Z"
 }
