@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "removed": [
   {
    "name": "Feedly",
@@ -374,69 +374,87 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "JimWishnone/TVBoxB",
-   "url": "https://github.com/JimWishnone/TVBoxB",
-   "slug": "video",
+   "name": "Laqta: Quran Moments",
+   "url": "https://testflight.apple.com/join/5BpuvCKM",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "WHITE EAGLE: World Quest",
+   "url": "https://testflight.apple.com/join/69GH1Ea4",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "ThaoYou30020/llm-router-free",
+   "url": "https://github.com/ThaoYou30020/llm-router-free",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "cyhub1122/tvbox",
-   "url": "https://github.com/cyhub1122/tvbox",
-   "slug": "video",
+   "name": "aSimmons5907/key-pool-rotator",
+   "url": "https://github.com/aSimmons5907/key-pool-rotator",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "CineYore/tvbox",
-   "url": "https://github.com/CineYore/tvbox",
-   "slug": "video",
+   "name": "ebbapanagiotou44/llm-key-rotator",
+   "url": "https://github.com/ebbapanagiotou44/llm-key-rotator",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "GD2021/z-box-watch",
-   "url": "https://github.com/GD2021/z-box-watch",
-   "slug": "video",
+   "name": "francoisokada/llm-key-pool",
+   "url": "https://github.com/francoisokada/llm-key-pool",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "HUANGCHANGXIN2/xifan-danmaku-proxy",
-   "url": "https://github.com/HUANGCHANGXIN2/xifan-danmaku-proxy",
-   "slug": "video",
+   "name": "Karimk899/free-llm-router",
+   "url": "https://github.com/Karimk899/free-llm-router",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "skxingyu/lx_music-",
-   "url": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js",
+   "name": "jia070310/lemon-muisc",
+   "url": "https://github.com/jia070310/lemon-muisc",
    "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "bryjenko/dtv",
-   "url": "https://github.com/bryjenko/dtv",
-   "slug": "live",
+   "name": "baixiao0919/folia-mod-lx-workspace",
+   "url": "https://github.com/baixiao0919/folia-mod-lx-workspace",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "nulldev85/Aether",
-   "url": "https://github.com/nulldev85/Aether",
-   "slug": "live",
+   "name": "acientemple/ElegantMusic",
+   "url": "https://github.com/acientemple/ElegantMusic",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "MurrayCMY/sendfolio",
-   "url": "https://docs.yourcompany.com/healthz",
+   "name": "yuloong07-star/MusicFree-PR-Build",
+   "url": "https://github.com/yuloong07-star/MusicFree-PR-Build",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "baidudock/ElegantMusic",
+   "url": "https://github.com/baidudock/ElegantMusic",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Neighboth/GPUHub",
+   "url": "https://github.com/Neighboth/GPUHub",
    "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "etrati-ge/Etrati",
-   "url": "https://github.com/etrati-ge/Etrati",
-   "slug": "domain",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "lanopivijo93782-ops/hiddify-vless-xhttp-parser",
-   "url": "https://raw.githubusercontent.com/lanopivijo93782-ops/hiddify-vless-xhttp-parser/main/sub/subscription.txt",
-   "slug": "cfip",
+   "name": "uWiiiDev/uWiiiNav",
+   "url": "https://github.com/uWiiiDev/uWiiiNav/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -626,11 +644,17 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "precis1onz/tokenation",
+   "url": "https://aistudio.google.com/apikey",
+   "slug": "ai",
+   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
    "name": "cdnjs/logs",
    "url": "https://cdnjs.com",
    "slug": "service",
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-09T03:56:23.505Z"
+ "updatedAt": "2026-12-09T20:46:41.281Z"
 }
