@@ -1839,6 +1839,14 @@
   "misses": 0,
   "name": "Pinterest"
  },
+ "430234732": {
+  "first_free_seen": null,
+  "last_price": 12.9,
+  "last_seen": "2026-12-09",
+  "max_price": 12.9,
+  "misses": 0,
+  "name": "Site Audit Pro"
+ },
  "432791399": {
   "first_free_seen": null,
   "last_price": 6.99,
@@ -2078,6 +2086,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Chick-fil-A"
+ },
+ "490179405": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-09",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Okta Verify"
  },
  "491024740": {
   "first_free_seen": null,

@@ -44,12 +44,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Teleprompter Camera: Cuemark",
-   "url": "https://testflight.apple.com/join/2qKzg8uq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "AURIGA: Chariot Racing",
    "url": "https://testflight.apple.com/join/2vZxD2HX",
    "slug": "apple",
@@ -206,6 +200,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Steam iOS beta",
+   "url": "https://testflight.apple.com/join/8BOPXsGz",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Loopalette",
    "url": "https://testflight.apple.com/join/8Du8Jr5r",
    "slug": "apple",
@@ -232,12 +232,6 @@
   {
    "name": "World Clock Time Widget",
    "url": "https://testflight.apple.com/join/8wa9T053",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Chronicle",
-   "url": "https://testflight.apple.com/join/93p77fVF",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -368,39 +362,81 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "name": "JimWishnone/TVBoxB",
+   "url": "https://github.com/JimWishnone/TVBoxB",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "CoMaps",
-   "url": "https://testflight.apple.com/join/EGSsGRn7",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "name": "cyhub1122/tvbox",
+   "url": "https://github.com/cyhub1122/tvbox",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "SixYin 六音源",
-   "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js",
+   "name": "CineYore/tvbox",
+   "url": "https://github.com/CineYore/tvbox",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "GD2021/z-box-watch",
+   "url": "https://github.com/GD2021/z-box-watch",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "HUANGCHANGXIN2/xifan-danmaku-proxy",
+   "url": "https://github.com/HUANGCHANGXIN2/xifan-danmaku-proxy",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "skxingyu/lx_music-",
+   "url": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js",
    "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "ikun 源",
-   "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/ikun/latest.js",
-   "slug": "music",
+   "name": "bryjenko/dtv",
+   "url": "https://github.com/bryjenko/dtv",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Shraddha-Saknure/Scalable-Static-Website-with-S3-Cloudflare-GitHub-Actions",
-   "url": "http://shraddha-photography-site.s3-website-us-east-1.amazonaws.com",
+   "name": "nulldev85/Aether",
+   "url": "https://github.com/nulldev85/Aether",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "MurrayCMY/sendfolio",
+   "url": "https://docs.yourcompany.com/healthz",
    "slug": "service",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "etrati-ge/Etrati",
+   "url": "https://github.com/etrati-ge/Etrati",
+   "slug": "domain",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "lanopivijo93782-ops/hiddify-vless-xhttp-parser",
+   "url": "https://raw.githubusercontent.com/lanopivijo93782-ops/hiddify-vless-xhttp-parser/main/sub/subscription.txt",
+   "slug": "cfip",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -596,5 +632,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-08T18:19:59.723Z"
+ "updatedAt": "2026-12-09T03:56:23.505Z"
 }
