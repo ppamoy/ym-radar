@@ -332,6 +332,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "高德地图-高德打车,导航公交地铁出行",
+   "url": "https://testflight.apple.com/join/C9b7GypS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Microsoft Authenticator",
    "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
@@ -374,88 +380,10 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Laqta: Quran Moments",
-   "url": "https://testflight.apple.com/join/5BpuvCKM",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "WHITE EAGLE: World Quest",
-   "url": "https://testflight.apple.com/join/69GH1Ea4",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "ThaoYou30020/llm-router-free",
-   "url": "https://github.com/ThaoYou30020/llm-router-free",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "aSimmons5907/key-pool-rotator",
-   "url": "https://github.com/aSimmons5907/key-pool-rotator",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "ebbapanagiotou44/llm-key-rotator",
-   "url": "https://github.com/ebbapanagiotou44/llm-key-rotator",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "francoisokada/llm-key-pool",
-   "url": "https://github.com/francoisokada/llm-key-pool",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Karimk899/free-llm-router",
-   "url": "https://github.com/Karimk899/free-llm-router",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "jia070310/lemon-muisc",
-   "url": "https://github.com/jia070310/lemon-muisc",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "baixiao0919/folia-mod-lx-workspace",
-   "url": "https://github.com/baixiao0919/folia-mod-lx-workspace",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "acientemple/ElegantMusic",
-   "url": "https://github.com/acientemple/ElegantMusic",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "yuloong07-star/MusicFree-PR-Build",
-   "url": "https://github.com/yuloong07-star/MusicFree-PR-Build",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "baidudock/ElegantMusic",
-   "url": "https://github.com/baidudock/ElegantMusic",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Neighboth/GPUHub",
-   "url": "https://github.com/Neighboth/GPUHub",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "uWiiiDev/uWiiiNav",
-   "url": "https://github.com/uWiiiDev/uWiiiNav/releases",
-   "slug": "app",
-   "reason": "连续 6 次验活不通"
+   "name": "NodeHub 订阅 · 新加坡地区",
+   "url": "https://crazygeeky.com/sub/sg.yaml",
+   "slug": "node",
+   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -644,17 +572,11 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "precis1onz/tokenation",
-   "url": "https://aistudio.google.com/apikey",
-   "slug": "ai",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
-  },
-  {
    "name": "cdnjs/logs",
    "url": "https://cdnjs.com",
    "slug": "service",
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-09T20:46:41.281Z"
+ "updatedAt": "2026-12-10T14:19:57.077Z"
 }
