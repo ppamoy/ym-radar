@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "removed": [
   {
    "name": "Feedly",
@@ -380,10 +380,46 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "NodeHub 订阅 · 新加坡地区",
-   "url": "https://crazygeeky.com/sub/sg.yaml",
-   "slug": "node",
-   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
+   "name": "PERZ - Jinsei to Kyō no Nokori Jikan",
+   "url": "https://testflight.apple.com/join/5GuFhzcc",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "theluckystrike/kickllm.com",
+   "url": "https://kickllm.com",
+   "slug": "ai",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "codersyn/yuedu-ios",
+   "url": "https://github.com/codersyn/yuedu-ios",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "dzh0ni/iPTV-FREE-LIST",
+   "url": "https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Trozovka/pocketmobalert",
+   "url": "https://github.com/Trozovka/pocketmobalert/releases",
+   "slug": "app",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "measure-sh/measure",
+   "url": "https://github.com/measure-sh/measure/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "intellinesia/snippet-app",
+   "url": "https://github.com/intellinesia/snippet-app/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -578,5 +614,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-10T14:19:57.077Z"
+ "updatedAt": "2026-12-11T09:24:57.306Z"
 }
