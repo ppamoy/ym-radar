@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "removed": [
   {
    "name": "Feedly",
@@ -28,6 +28,12 @@
   {
    "name": "ESP32 Agent",
    "url": "https://testflight.apple.com/join/1xQHgJcA",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Spektra IPTV Player",
+   "url": "https://testflight.apple.com/join/27Ers3Td",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -242,6 +248,18 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "腾讯视频HD",
+   "url": "https://testflight.apple.com/join/9JaSzwSN",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "和风天气 - 可视化天气 beta",
+   "url": "https://testflight.apple.com/join/9KR0Xx7E",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Slips - Quick Notes",
    "url": "https://testflight.apple.com/join/9QGyahYr",
    "slug": "apple",
@@ -262,6 +280,12 @@
   {
    "name": "SproutFlow",
    "url": "https://testflight.apple.com/join/A8rz3EMa",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "PodLocal",
+   "url": "https://testflight.apple.com/join/AHvpt3Fr",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -332,12 +356,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "高德地图-高德打车,导航公交地铁出行",
-   "url": "https://testflight.apple.com/join/C9b7GypS",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Microsoft Authenticator",
    "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
@@ -356,12 +374,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "UboPod",
-   "url": "https://testflight.apple.com/join/DDPbpKf3",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Buffer: Social Media Manager",
    "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
@@ -374,52 +386,22 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "PERZ - Jinsei to Kyō no Nokori Jikan",
-   "url": "https://testflight.apple.com/join/5GuFhzcc",
+   "name": "Mori Game",
+   "url": "https://testflight.apple.com/join/2erTEMPT",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "theluckystrike/kickllm.com",
-   "url": "https://kickllm.com",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
+   "name": "tsukaigokochi - Money Spending Feelings Journal",
+   "url": "https://testflight.apple.com/join/A1WMB5EC",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "codersyn/yuedu-ios",
-   "url": "https://github.com/codersyn/yuedu-ios",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "dzh0ni/iPTV-FREE-LIST",
-   "url": "https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u",
+   "name": "roohstah-cyber/iptv-de-maxxx",
+   "url": "https://github.com/roohstah-cyber/iptv-de-maxxx",
    "slug": "live",
    "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Trozovka/pocketmobalert",
-   "url": "https://github.com/Trozovka/pocketmobalert/releases",
-   "slug": "app",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "measure-sh/measure",
-   "url": "https://github.com/measure-sh/measure/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "intellinesia/snippet-app",
-   "url": "https://github.com/intellinesia/snippet-app/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -606,13 +588,7 @@
    "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-11T09:24:57.306Z"
+ "updatedAt": "2026-12-12T05:55:28.502Z"
 }
