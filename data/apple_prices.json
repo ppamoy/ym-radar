@@ -2599,6 +2599,14 @@
   "misses": 0,
   "name": "Link to Windows"
  },
+ "6445905219": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-13",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "DramaBox - Stream Drama Shorts"
+ },
  "6446901002": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
@@ -4054,6 +4062,14 @@
   "max_price": 2.99,
   "misses": 0,
   "name": "Regula: Sleep & HRV for Watch"
+ },
+ "6843782593": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-13",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Bubu Dudu World"
  },
  "686449807": {
   "first_free_seen": null,
