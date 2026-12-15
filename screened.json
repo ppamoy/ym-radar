@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "removed": [
   {
    "name": "Feedly",
@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spektra IPTV Player",
-   "url": "https://testflight.apple.com/join/27Ers3Td",
+   "name": "Weibo intl. beta",
+   "url": "https://testflight.apple.com/join/2LslNUOW",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -92,12 +92,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "微信输入法",
-   "url": "https://testflight.apple.com/join/406CXlN8",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "EchoDrop",
    "url": "https://testflight.apple.com/join/42j8T4ns",
    "slug": "apple",
@@ -118,6 +112,12 @@
   {
    "name": "ReadStreak",
    "url": "https://testflight.apple.com/join/5heMqF9p",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "AuditionAlly",
+   "url": "https://testflight.apple.com/join/5wKMdDAQ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -238,6 +238,12 @@
   {
    "name": "World Clock Time Widget",
    "url": "https://testflight.apple.com/join/8wa9T053",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Chronicle",
+   "url": "https://testflight.apple.com/join/93p77fVF",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -380,50 +386,50 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Accretion: The Vein",
-   "url": "https://testflight.apple.com/join/Dtc4ZCFu",
+   "name": "Snappy Wallet",
+   "url": "https://testflight.apple.com/join/1CyjcBUT",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
+   "name": "Lattice Rounds",
+   "url": "https://testflight.apple.com/join/3kyGvsJU",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "EARTH 3D | Ultra real planet",
-   "url": "https://apps.apple.com/us/app/earth-3d-ultra-real-planet/id550152297",
+   "name": "WHITE EAGLE: World Quest",
+   "url": "https://testflight.apple.com/join/69GH1Ea4",
    "slug": "apple",
-   "reason": "苹果栏：限免结束（价格回升）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "looomix/TVbox-Configs",
-   "url": "https://cdn.jsdelivr.net/gh/looomix/TVbox-Configs@main/api/tvbox.json",
-   "slug": "video",
+   "name": "QyQj/EjyBookSource",
+   "url": "https://raw.githubusercontent.com/QyQj/EjyBookSource/main/00shuge.json",
+   "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "ElRoutel/Tidol-Legacy",
-   "url": "https://github.com/ElRoutel/Tidol-Legacy",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "murabytesoftware/muratools-guides",
-   "url": "https://muratools.pages.dev/",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "sh4tter815/NissinGeppoLauncher",
-   "url": "https://github.com/sh4tter815/NissinGeppoLauncher/releases",
+   "name": "Alok58947/nova-music-android",
+   "url": "https://github.com/Alok58947/nova-music-android/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "papajon123/meshpilot-android",
-   "url": "https://github.com/papajon123/meshpilot-android/releases",
+   "name": "afdaliable/sambungayat",
+   "url": "https://github.com/afdaliable/sambungayat/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "devag7/jantahr",
+   "url": "https://github.com/devag7/jantahr/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "taskero-dk/taskero",
+   "url": "https://github.com/taskero-dk/taskero/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -600,13 +606,7 @@
    "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "sadsadsadsadadsa936-tech/candy-call-ios",
-   "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-14T07:56:18.019Z"
+ "updatedAt": "2026-12-15T10:17:48.548Z"
 }
