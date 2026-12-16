@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "removed": [
   {
    "name": "Feedly",
@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Weibo intl. beta",
-   "url": "https://testflight.apple.com/join/2LslNUOW",
+   "name": "Spektra IPTV Player",
+   "url": "https://testflight.apple.com/join/27Ers3Td",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -158,6 +158,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Conflux - Video Player",
+   "url": "https://testflight.apple.com/join/6TM1SKUH",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Zombies Endless",
    "url": "https://testflight.apple.com/join/6Ya9E8jU",
    "slug": "apple",
@@ -190,6 +196,12 @@
   {
    "name": "Reword Game",
    "url": "https://testflight.apple.com/join/7B6CMRnZ",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Pebble Sphere",
+   "url": "https://testflight.apple.com/join/7fg4Bj4z",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -254,12 +266,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "和风天气 - 可视化天气 beta",
-   "url": "https://testflight.apple.com/join/9KR0Xx7E",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Slips - Quick Notes",
    "url": "https://testflight.apple.com/join/9QGyahYr",
    "slug": "apple",
@@ -308,8 +314,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Mornin: Heavy Sleeper Alarm",
+   "url": "https://testflight.apple.com/join/AmYFvFmE",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Vardum Private Messaging",
    "url": "https://testflight.apple.com/join/Aqay7XH2",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Sumi: Graph-based Outline Note",
+   "url": "https://testflight.apple.com/join/B1sKJk24",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -368,68 +386,44 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Snappy Wallet",
-   "url": "https://testflight.apple.com/join/1CyjcBUT",
+   "name": "Coinote: Money Journal",
+   "url": "https://testflight.apple.com/join/7EJwwRXj",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Lattice Rounds",
-   "url": "https://testflight.apple.com/join/3kyGvsJU",
+   "name": "Scene: Films &amp; TV",
+   "url": "https://testflight.apple.com/join/7h1fy2Jf",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "WHITE EAGLE: World Quest",
-   "url": "https://testflight.apple.com/join/69GH1Ea4",
+   "name": "SimpleRed",
+   "url": "https://testflight.apple.com/join/BUxaT6Xw",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "QyQj/EjyBookSource",
-   "url": "https://raw.githubusercontent.com/QyQj/EjyBookSource/main/00shuge.json",
+   "name": "源仓库 yckceo 书源合集（1000+）",
+   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/35.json",
    "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Alok58947/nova-music-android",
-   "url": "https://github.com/Alok58947/nova-music-android/releases",
+   "name": "源仓库 yckceo 书源合集（442 条）",
+   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/9.json",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "MrSpideyNihal/lockfeed",
+   "url": "https://github.com/MrSpideyNihal/lockfeed/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "afdaliable/sambungayat",
-   "url": "https://github.com/afdaliable/sambungayat/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "devag7/jantahr",
-   "url": "https://github.com/devag7/jantahr/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "taskero-dk/taskero",
-   "url": "https://github.com/taskero-dk/taskero/releases",
+   "name": "teerthakoduri/StockChest",
+   "url": "https://github.com/teerthakoduri/StockChest/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -608,5 +602,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-15T10:17:48.548Z"
+ "updatedAt": "2026-12-16T06:07:22.265Z"
 }
