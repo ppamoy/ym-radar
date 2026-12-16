@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "removed": [
   {
    "name": "Feedly",
@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spektra IPTV Player",
-   "url": "https://testflight.apple.com/join/27Ers3Td",
+   "name": "Weibo intl. beta",
+   "url": "https://testflight.apple.com/join/2LslNUOW",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -46,6 +46,12 @@
   {
    "name": "Jira Cloud by Atlassian",
    "url": "https://testflight.apple.com/join/2lm7vHBS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Angel Live - tvOS",
+   "url": "https://testflight.apple.com/join/2oZuwSHJ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -152,7 +158,7 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Loane – Coach de vie &amp; Journal",
+   "name": "Loane – Coach de vie & Journal",
    "url": "https://testflight.apple.com/join/6Mmry4w4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
@@ -272,6 +278,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Vik: Podcast Player",
+   "url": "https://testflight.apple.com/join/9uRBnNNj",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Ulysses: Writing App",
    "url": "https://testflight.apple.com/join/A0Dru9VV",
    "slug": "apple",
@@ -350,7 +362,7 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Meowtch: Cat Dating &amp; Friends",
+   "name": "Meowtch: Cat Dating & Friends",
    "url": "https://testflight.apple.com/join/Bxv6BpKz",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
@@ -358,12 +370,6 @@
   {
    "name": "NPMusic",
    "url": "https://testflight.apple.com/join/BzeDCYX4",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Facebook",
-   "url": "https://testflight.apple.com/join/C1a3MRG4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -386,46 +392,34 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Coinote: Money Journal",
-   "url": "https://testflight.apple.com/join/7EJwwRXj",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Bandvance",
+   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Scene: Films &amp; TV",
-   "url": "https://testflight.apple.com/join/7h1fy2Jf",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "SimpleRed",
-   "url": "https://testflight.apple.com/join/BUxaT6Xw",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "源仓库 yckceo 书源合集（1000+）",
-   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/35.json",
-   "slug": "book",
+   "name": "kozmali/sk-cz-epg",
+   "url": "https://raw.githubusercontent.com/kozmali/sk-cz-iptv/refs/heads/main/sk_cz_iptv.m3u",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "源仓库 yckceo 书源合集（442 条）",
-   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/9.json",
-   "slug": "book",
+   "name": "mixxermannipro/OpenHealth",
+   "url": "https://github.com/mixxermannipro/OpenHealth/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "MrSpideyNihal/lockfeed",
-   "url": "https://github.com/MrSpideyNihal/lockfeed/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "teerthakoduri/StockChest",
-   "url": "https://github.com/teerthakoduri/StockChest/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -560,12 +554,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "gablilli/chocomilkyX",
-   "url": "https://github.com/gablilli/chocomilkyX/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "dv7vdbjs8q-spec/cortex-anime",
    "url": "https://github.com/dv7vdbjs8q-spec/cortex-anime/releases",
    "slug": "apple",
@@ -602,5 +590,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-16T06:07:22.265Z"
+ "updatedAt": "2026-12-16T17:21:40.678Z"
 }
