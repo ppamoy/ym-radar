@@ -380,68 +380,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "angga0x3/ofm-free-render",
-   "url": "https://github.com/angga0x3/ofm-free-render",
-   "slug": "ai",
+   "name": "geryenkohawsen/dev-skill-icons",
+   "url": "https://dev-skill-icons.geryenkohawsen.workers.dev/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "chenqq2026/Tvbox-public",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/chenqq2026/Tvbox-public/main/config_all.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Trimmy7/tv-config",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/Trimmy7/tv-config/main/vod-all.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "sylvan97/tvbox-hub",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/sylvan97/tvbox-hub/main/dist/lite.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "lishuncai8881/TVBox",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "zhou2533/AnhePlayer-mac",
-   "url": "https://github.com/zhou2533/AnhePlayer-mac",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "TianmuTNT/iptv",
-   "url": "https://ghfast.top/raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "joname1/BestCFip",
-   "url": "https://ghfast.top/https://github.com/joname1/BestCFip/blob/main/ipv4.txt",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "free18/v2ray 免费订阅（机场中文网核验页）",
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
+   "name": "BOB0098/nodes",
+   "url": "https://github.com/BOB0098/nodes",
    "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "88888x88888x88888-ops/apps-catalog",
-   "url": "https://github.com/88888x88888x88888-ops/apps-catalog/releases",
+   "name": "Bansify/notes",
+   "url": "https://github.com/Bansify/notes/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -608,5 +560,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-18T05:10:34.594Z"
+ "updatedAt": "2026-12-18T12:42:07.457Z"
 }

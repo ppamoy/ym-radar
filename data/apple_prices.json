@@ -4351,6 +4351,14 @@
   "misses": 0,
   "name": "Bubu Dudu World"
  },
+ "6844809071": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-18",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Taijuben"
+ },
  "6845463976": {
   "first_free_seen": null,
   "last_price": 2.99,
@@ -4630,6 +4638,14 @@
   "max_price": 6.99,
   "misses": 0,
   "name": "Things 3"
+ },
+ "908905093": {
+  "first_free_seen": null,
+  "last_price": 9.99,
+  "last_seen": "2026-12-18",
+  "max_price": 9.99,
+  "misses": 0,
+  "name": "Lumy"
  },
  "912536422": {
   "first_free_seen": null,
