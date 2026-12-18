@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "removed": [
   {
    "name": "Feedly",
@@ -206,12 +206,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pebble Sphere",
-   "url": "https://testflight.apple.com/join/7fg4Bj4z",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Easy List Plan",
    "url": "https://testflight.apple.com/join/7qcqzkuD",
    "slug": "apple",
@@ -308,6 +302,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Time for Coffee!",
+   "url": "https://testflight.apple.com/join/ACkjB1Xh",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "PodLocal",
    "url": "https://testflight.apple.com/join/AHvpt3Fr",
    "slug": "apple",
@@ -380,22 +380,34 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "geryenkohawsen/dev-skill-icons",
-   "url": "https://dev-skill-icons.geryenkohawsen.workers.dev/",
+   "name": "bubu629/eth-tv-iptv-m3u8-global-live",
+   "url": "https://github.com/bubu629/eth-tv-iptv-m3u8-global-live",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "bshelby88/raen-bounties",
+   "url": "https://settlement-collector.fly.dev/proof",
    "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "BOB0098/nodes",
-   "url": "https://github.com/BOB0098/nodes",
-   "slug": "node",
+   "name": "byronbroughten/utils",
+   "url": "https://github.com/byronbroughten/utils",
+   "slug": "domain",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Bansify/notes",
-   "url": "https://github.com/Bansify/notes/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "muqeem72-R/typelab",
+   "url": "https://github.com/muqeem72-R/typelab",
+   "slug": "cfip",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "sinavm/SVM",
+   "url": "https://github.com/sinavm/SVM",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -560,5 +572,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-18T12:42:07.457Z"
+ "updatedAt": "2026-12-18T22:05:26.703Z"
 }
