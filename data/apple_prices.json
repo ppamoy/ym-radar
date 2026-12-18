@@ -135,6 +135,14 @@
   "misses": 0,
   "name": "Uber Eats: Food & Groceries"
  },
+ "1060683933": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-18",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Too Good To Go: End Food Waste"
+ },
  "1062022008": {
   "first_free_seen": null,
   "last_price": 19.99,
@@ -769,7 +777,7 @@
  },
  "1453808408": {
   "first_free_seen": null,
-  "last_price": 2.99,
+  "last_price": 1.99,
   "last_seen": "2026-12-18",
   "max_price": 3.0,
   "misses": 0,
@@ -793,8 +801,8 @@
  },
  "1459520638": {
   "first_free_seen": null,
-  "last_price": 9.99,
-  "last_seen": "2026-11-27",
+  "last_price": 4.99,
+  "last_seen": "2026-12-18",
   "max_price": 9.99,
   "misses": 0,
   "name": "Wingspan: The Board Game"
@@ -1183,6 +1191,14 @@
   "misses": 0,
   "name": "Ace Attorney Trilogy"
  },
+ "1622869542": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-18",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Kingdom Rush 5: Alliance TD"
+ },
  "1625289361": {
   "first_free_seen": null,
   "last_price": 0.99,
@@ -1486,6 +1502,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Chipotle"
+ },
+ "327963391": {
+  "first_free_seen": null,
+  "last_price": 7.99,
+  "last_seen": "2026-12-18",
+  "max_price": 7.99,
+  "misses": 0,
+  "name": "Pedi STAT"
  },
  "333206289": {
   "first_free_seen": null,
@@ -2286,6 +2310,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Google Drive"
+ },
+ "509199715": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-18",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "AMC Theatres: Movies & More"
  },
  "512142109": {
   "first_free_seen": null,
