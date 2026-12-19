@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "removed": [
   {
    "name": "Feedly",
@@ -344,12 +344,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Sumi: Graph-based Outline Note",
-   "url": "https://testflight.apple.com/join/B1sKJk24",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "豆瓣阅读",
    "url": "https://testflight.apple.com/join/Bh2Bo9ab",
    "slug": "apple",
@@ -392,15 +386,51 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "XYXF159357/AnhePlayer-Mobile-test",
-   "url": "https://github.com/XYXF159357/AnhePlayer-Mobile-test",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "rajaworks26/iptv-combined",
-   "url": "https://raw.githubusercontent.com/rajaworks26/iptv-combined/main/combined.m3u",
-   "slug": "live",
+   "name": "Bandvance",
+   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Anagram Dungeon",
+   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Hatracker",
+   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Lanternfall: Puzzle Adventure",
+   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Pokett",
+   "url": "https://testflight.apple.com/join/5w6HwRgb",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "MOGU Plush Planet",
+   "url": "https://testflight.apple.com/join/C5cz7dSa",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "jxshengjianping/tvbox-config",
+   "url": "https://github.com/jxshengjianping/tvbox-config",
+   "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -596,5 +626,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-19T12:05:44.406Z"
+ "updatedAt": "2026-12-19T17:07:15.108Z"
 }
