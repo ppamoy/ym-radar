@@ -392,46 +392,58 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bandvance",
-   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Anagram Dungeon",
-   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Hatracker",
-   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Lanternfall: Puzzle Adventure",
-   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pokett",
-   "url": "https://testflight.apple.com/join/5w6HwRgb",
+   "name": "Herald TV Companion",
+   "url": "https://testflight.apple.com/join/DkeWfEmM",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "MOGU Plush Planet",
-   "url": "https://testflight.apple.com/join/C5cz7dSa",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "jxshengjianping/tvbox-config",
-   "url": "https://github.com/jxshengjianping/tvbox-config",
-   "slug": "video",
+   "name": "hebijunge/musicfree-plugins",
+   "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "qunquanrui-coder/LegadoReader-iOS",
+   "url": "https://github.com/qunquanrui-coder/LegadoReader-iOS",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "muntasimulhaque/quran",
+   "url": "https://github.com/muntasimulhaque/quran/releases",
+   "slug": "app",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Jcmr5720/mel",
+   "url": "https://github.com/Jcmr5720/mel/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -602,12 +614,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "HARSHBHINDER/Angra-iOS-Streaming",
-   "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "ShrubHub-iOS/ShrubLibrary",
    "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
    "slug": "apple",
@@ -626,5 +632,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-19T17:07:15.108Z"
+ "updatedAt": "2026-12-19T21:22:44.933Z"
 }
