@@ -416,16 +416,16 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Herald TV Companion",
-   "url": "https://testflight.apple.com/join/DkeWfEmM",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "name": "wangjunnihao/legado-sources",
+   "url": "https://cdn.jsdelivr.net/gh/wangjunnihao/legado-sources@main/sources-all-1.json",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Yeezy Tracker: Drop Alerts",
-   "url": "https://testflight.apple.com/join/2ndj5KQk",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "name": "furkanalptokac/iptv-playlist",
+   "url": "https://raw.githubusercontent.com/furkanalptokac/iptv-playlist/main/playlist.m3u",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -614,5 +614,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-20T04:49:35.068Z"
+ "updatedAt": "2026-12-20T12:11:42.005Z"
 }
