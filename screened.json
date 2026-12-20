@@ -422,28 +422,10 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "hebijunge/musicfree-plugins",
-   "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "qunquanrui-coder/LegadoReader-iOS",
-   "url": "https://github.com/qunquanrui-coder/LegadoReader-iOS",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "muntasimulhaque/quran",
-   "url": "https://github.com/muntasimulhaque/quran/releases",
-   "slug": "app",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Jcmr5720/mel",
-   "url": "https://github.com/Jcmr5720/mel/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "Yeezy Tracker: Drop Alerts",
+   "url": "https://testflight.apple.com/join/2ndj5KQk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -632,5 +614,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-19T21:22:44.933Z"
+ "updatedAt": "2026-12-20T04:49:35.068Z"
 }
