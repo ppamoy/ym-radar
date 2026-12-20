@@ -404,27 +404,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "gyyst/songloft-plugin-lxmusic",
-   "url": "https://github.com/gyyst/songloft-plugin-lxmusic",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "hongboxin-code/lx-music-tv-kawarp",
-   "url": "https://github.com/hongboxin-code/lx-music-tv-kawarp",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "onlyactions/proxy-scanner",
-   "url": "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.txt",
-   "slug": "node",
+   "name": "hesanyue50-lang/tvbox-config",
+   "url": "https://github.com/hesanyue50-lang/tvbox-config",
+   "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -608,5 +590,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-20T17:21:53.590Z"
+ "updatedAt": "2026-12-20T21:41:23.338Z"
 }
