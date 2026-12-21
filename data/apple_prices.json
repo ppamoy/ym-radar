@@ -953,8 +953,8 @@
  },
  "1491530147": {
   "first_free_seen": null,
-  "last_price": 9.99,
-  "last_seen": "2026-11-25",
+  "last_price": 6.99,
+  "last_seen": "2026-12-21",
   "max_price": 9.99,
   "misses": 0,
   "name": "Slay the Spire"
@@ -3039,6 +3039,14 @@
   "misses": 0,
   "name": "Aeropostale: Teen Clothing"
  },
+ "6504849169": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-21",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "NetShort - Popular Dramas & TV"
+ },
  "650684932": {
   "first_free_seen": null,
   "last_price": 9.99,
@@ -3473,8 +3481,8 @@
  },
  "6758328352": {
   "first_free_seen": null,
-  "last_price": 6.99,
-  "last_seen": "2026-11-25",
+  "last_price": 4.19,
+  "last_seen": "2026-12-21",
   "max_price": 6.99,
   "misses": 0,
   "name": "Scritchy Scratchy"
@@ -3817,8 +3825,8 @@
  },
  "6801113954": {
   "first_free_seen": null,
-  "last_price": 9.99,
-  "last_seen": "2026-11-25",
+  "last_price": 6.99,
+  "last_seen": "2026-12-21",
   "max_price": 9.99,
   "misses": 0,
   "name": "Booster Pack Heroes"
@@ -4214,6 +4222,14 @@
   "max_price": 7.99,
   "misses": 0,
   "name": "Super C80: Epic Synth + MPE"
+ },
+ "6831212598": {
+  "first_free_seen": null,
+  "last_price": 8.99,
+  "last_seen": "2026-12-21",
+  "max_price": 8.99,
+  "misses": 0,
+  "name": "ReStory: Chill Repair Shop™"
  },
  "6831588472": {
   "first_free_seen": null,
