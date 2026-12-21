@@ -404,9 +404,15 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "hesanyue50-lang/tvbox-config",
-   "url": "https://github.com/hesanyue50-lang/tvbox-config",
+   "name": "hulupi/shiyin",
+   "url": "https://github.com/hulupi/shiyin",
    "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "chrisaihub/my-lx-music",
+   "url": "https://github.com/chrisaihub/my-lx-music",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -560,12 +566,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "psydemekum/house-capture-ipad",
-   "url": "https://github.com/psydemekum/house-capture-ipad/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "rnetis/resonance",
    "url": "https://github.com/rnetis/resonance/releases",
    "slug": "apple",
@@ -590,5 +590,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-20T21:41:23.338Z"
+ "updatedAt": "2026-12-21T05:16:31.487Z"
 }
