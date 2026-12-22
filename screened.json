@@ -380,40 +380,40 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "duoduo61/netease-music-source",
-   "url": "https://raw.githubusercontent.com/duoduo61/netease-music-source/refs/heads/main/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-1.0.0.js",
-   "slug": "music",
+   "name": "Sippy: Track All Drinks",
+   "url": "https://testflight.apple.com/join/2dkDfq3b",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Bandvance",
+   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Anagram Dungeon",
+   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Lanternfall: Puzzle Adventure",
+   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Pokett",
+   "url": "https://testflight.apple.com/join/5w6HwRgb",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "nuhmanpk/Awesome-Web-Hosting",
+   "url": "https://nuhmanpk.github.io/Awesome-Web-Hosting/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "ZenithStellar/mytv-playlist",
-   "url": "https://raw.githubusercontent.com/ZenithStellar/astro-playlist/main/fermata.m3u",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "254057007-eng/best-cf-ips-personal",
-   "url": "https://raw.githubusercontent.com/254057007-eng/best-cf-ips-personal/main/best-cf-ipv4.txt",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "ersin-simsek/ErsinPro-Launcher",
-   "url": "https://github.com/ersin-simsek/ErsinPro-Launcher/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "R3G1ST/store-global",
-   "url": "https://github.com/R3G1ST/store-global/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "thatsokdude/ApkShrinker",
-   "url": "https://github.com/thatsokdude/ApkShrinker/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -426,6 +426,12 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "maclub-net/IPAToolKit",
+   "url": "https://github.com/maclub-net/IPAToolKit/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
@@ -518,12 +524,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "maclub-net/IPAToolKit",
-   "url": "https://github.com/maclub-net/IPAToolKit/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "Iuricorreia/jarvis-mobile-ios-releases",
    "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
    "slug": "apple",
@@ -590,5 +590,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-22T00:34:40.593Z"
+ "updatedAt": "2026-12-22T14:05:22.690Z"
 }
