@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "removed": [
   {
    "name": "Feedly",
@@ -392,9 +392,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "wyglaf01/WygTV-AndroidTV",
-   "url": "https://github.com/wyglaf01/WygTV-AndroidTV",
-   "slug": "live",
+   "name": "huyouming57-lab/MusicFree-Plugins-Johnson-Hu",
+   "url": "https://raw.githubusercontent.com/huyouming57-lab/MusicFree-Plugins-Johnson-Hu/main/plugins.json",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -482,12 +482,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "momsbisburi/maldivescinema-ios",
-   "url": "https://github.com/momsbisburi/maldivescinema-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "smartmaster35rus-dev/Apple-Apps",
    "url": "https://github.com/smartmaster35rus-dev/Apple-Apps/releases",
    "slug": "apple",
@@ -566,5 +560,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-23T13:47:33.757Z"
+ "updatedAt": "2026-12-23T23:03:24.875Z"
 }
