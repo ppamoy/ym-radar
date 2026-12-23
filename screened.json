@@ -392,57 +392,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Herald TV Companion",
-   "url": "https://testflight.apple.com/join/DkeWfEmM",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Plozz Player",
-   "url": "https://testflight.apple.com/join/EKfReNMu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "qlong8807/MusicFree",
-   "url": "https://raw.gitcode.com/maotoumao/MusicFreePlugins/raw/master/plugins.json",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "akuncadangans1tu-beep/iptv-indonesia",
-   "url": "https://github.com/akuncadangans1tu-beep/iptv-indonesia",
+   "name": "wyglaf01/WygTV-AndroidTV",
+   "url": "https://github.com/wyglaf01/WygTV-AndroidTV",
    "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "alireza786786/V2RAY-BREACHING-THE-BARRIERS",
-   "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/normal/mix.txt",
-   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -614,5 +566,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-23T05:56:35.718Z"
+ "updatedAt": "2026-12-23T13:47:33.757Z"
 }
