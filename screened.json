@@ -374,46 +374,22 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "OneForAllHub/free-llm-apis-live",
-   "url": "https://oneforallhub.github.io/free-llm-apis-live/",
-   "slug": "ai",
+   "name": "F0rc3Run/F0rc3Run",
+   "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "junhong044/tvbox-ysc-config",
-   "url": "https://6296.kstore.vip/facat.json",
-   "slug": "video",
+   "name": "mahdyaralipor/v2all",
+   "url": "https://raw.githubusercontent.com/mahdyaralipor/v2all/main/real_sub.txt",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "OneForAllHub/free-for-devs-live",
-   "url": "https://oneforallhub.github.io/free-for-devs-live/",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "tolsocooperations/free-claude-code",
-   "url": "https://github.com/tolsocooperations/free-claude-code",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
+   "name": "ericerkz/kept",
+   "url": "https://github.com/ericerkz/kept/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -570,13 +546,7 @@
    "url": "https://github.com/moul/pkgman/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-24T05:58:55.898Z"
+ "updatedAt": "2026-12-24T13:56:14.571Z"
 }
