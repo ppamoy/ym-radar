@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "removed": [
   {
    "name": "Feedly",
@@ -34,6 +34,12 @@
   {
    "name": "ESP32 Agent",
    "url": "https://testflight.apple.com/join/1xQHgJcA",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Allspark",
+   "url": "https://testflight.apple.com/join/29gE9tQ4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -368,26 +374,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "F0rc3Run/F0rc3Run",
-   "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt",
-   "slug": "node",
+   "name": "shiningsprk-arch/tool_book_source",
+   "url": "https://github.com/shiningsprk-arch/tool_book_source",
+   "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "mahdyaralipor/v2all",
-   "url": "https://raw.githubusercontent.com/mahdyaralipor/v2all/main/real_sub.txt",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
+   "name": "plentysoftware/plenty-weather",
+   "url": "https://github.com/plentysoftware/plenty-weather/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "ericerkz/kept",
-   "url": "https://github.com/ericerkz/kept/releases",
+   "name": "plentysoftware/plenty-fdroid",
+   "url": "https://github.com/plentysoftware/plenty-fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -548,5 +548,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-24T13:56:14.571Z"
+ "updatedAt": "2026-12-24T22:57:15.718Z"
 }
