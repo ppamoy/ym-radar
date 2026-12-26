@@ -386,9 +386,57 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "xiaobao1980/autosub",
-   "url": "https://raw.githubusercontent.com/xiaobao1980/autosub/sub/autosub.yaml",
-   "slug": "node",
+   "name": "Yarn+duo",
+   "url": "https://testflight.apple.com/join/CB7Tczm3",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Folio Money",
+   "url": "https://testflight.apple.com/join/4be89t1Q",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Bolo: Speak &amp; Swipe",
+   "url": "https://testflight.apple.com/join/DhXY8vhy",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Bloop.email",
+   "url": "https://testflight.apple.com/join/4wAKYnNp",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "1088766-sketch/freeapi-radar",
+   "url": "https://github.com/1088766-sketch/freeapi-radar",
+   "slug": "ai",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Kosthi/ipatool-rs",
+   "url": "https://github.com/Kosthi/ipatool-rs/releases",
+   "slug": "apple",
+   "reason": "连续 3 次验活不通"
+  },
+  {
+   "name": "chshch1/Byd-MF",
+   "url": "https://github.com/chshch1/Byd-MF",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Theeht-et/legado-tidy-tool",
+   "url": "https://github.com/Theeht-et/legado-tidy-tool",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "bgm6335/Stark-Hub-Forge",
+   "url": "https://bgm6335.github.io/Stark-Hub-Forge/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -534,7 +582,13 @@
    "url": "https://github.com/moul/pkgman/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "cdnjs/logs",
+   "url": "https://cdnjs.com",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-25T22:56:26.010Z"
+ "updatedAt": "2026-12-26T05:44:51.682Z"
 }
