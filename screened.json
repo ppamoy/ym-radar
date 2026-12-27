@@ -380,10 +380,16 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
+   "name": "Kosmo Camera",
+   "url": "https://testflight.apple.com/join/EJbecAQ6",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Hululu007/XingHeVideo",
+   "url": "https://github.com/Hululu007/XingHeVideo",
+   "slug": "adult",
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -488,12 +494,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "ossypder/NoiseRepViewer-iOS",
-   "url": "https://github.com/ossypder/NoiseRepViewer-iOS/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "gablilli/chocomilkyX",
    "url": "https://github.com/gablilli/chocomilkyX/releases",
    "slug": "apple",
@@ -522,13 +522,7 @@
    "url": "https://github.com/moul/pkgman/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-27T05:29:51.517Z"
+ "updatedAt": "2026-12-27T13:15:01.499Z"
 }
