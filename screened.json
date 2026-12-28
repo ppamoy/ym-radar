@@ -482,6 +482,12 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "Iuricorreia/jarvis-mobile-ios-releases",
+   "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "gablilli/chocomilkyX",
    "url": "https://github.com/gablilli/chocomilkyX/releases",
    "slug": "apple",
@@ -512,5 +518,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-27T22:18:28.464Z"
+ "updatedAt": "2026-12-28T06:00:52.932Z"
 }
