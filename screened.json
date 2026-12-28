@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "removed": [
   {
    "name": "Feedly",
@@ -386,6 +386,66 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Urbit Aero",
+   "url": "https://testflight.apple.com/join/5yaneksC",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Nathan Run",
+   "url": "https://testflight.apple.com/join/ACgt1Jnt",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "FSDDash",
+   "url": "https://testflight.apple.com/join/14Wk4wF8",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "OneJot: AI Life &amp; Money Log",
+   "url": "https://testflight.apple.com/join/CaGJDYvy",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Call of Duty: Mobile Beta Test",
+   "url": "https://testflight.apple.com/join/7M4pPKqb",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "GioStamp",
+   "url": "https://testflight.apple.com/join/7cxtSHEd",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Memelord: Meme Library &amp; Maker",
+   "url": "https://testflight.apple.com/join/9UvnrVpR",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Alcove 3D",
+   "url": "https://testflight.apple.com/join/73VmRRpT",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Cove One",
+   "url": "https://testflight.apple.com/join/Ceb45eVS",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "nexckycort/granea",
+   "url": "https://github.com/nexckycort/granea/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
    "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
    "slug": "cfip",
@@ -396,6 +456,12 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
@@ -418,12 +484,6 @@
   {
    "name": "maclub-net/IPAToolKit",
    "url": "https://github.com/maclub-net/IPAToolKit/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -518,5 +578,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-28T06:00:52.932Z"
+ "updatedAt": "2026-12-28T16:21:30.482Z"
 }
