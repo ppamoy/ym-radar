@@ -86,6 +86,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "North Memory",
+   "url": "https://testflight.apple.com/join/3nGNKXeS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Proton VPN: Fast & Secure",
    "url": "https://testflight.apple.com/join/3yl2MSbw",
    "slug": "apple",
@@ -110,8 +116,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Squirrel Patrol",
+   "url": "https://testflight.apple.com/join/43rvjGut",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Theta Wellness",
    "url": "https://testflight.apple.com/join/47XmGuKU",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Fogón",
+   "url": "https://testflight.apple.com/join/49F6zZWA",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -238,6 +256,12 @@
   {
    "name": "Sleep Cycle alarm clock",
    "url": "https://testflight.apple.com/join/8RcEFqFF",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Vigilant Word of the LORD",
+   "url": "https://testflight.apple.com/join/8V8NuYk8",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -386,62 +410,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Just Smaller: Image Compressor",
-   "url": "https://testflight.apple.com/join/DCrvvcbG",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Plozz Player",
-   "url": "https://testflight.apple.com/join/EKfReNMu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "meishero/cf-bestip",
-   "url": "https://github.com/meishero/cf-bestip",
+   "name": "CFYes 优选 IP 接口（090227）",
+   "url": "https://addressesapi.090227.xyz/CloudFlareYes",
    "slug": "cfip",
    "reason": "连续 6 次验活不通"
   },
@@ -464,6 +434,12 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "lgg/awesome-ios-sideloading",
+   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "scs0209/app-anatomy",
    "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
@@ -472,12 +448,6 @@
   {
    "name": "illixion/Apparition",
    "url": "https://github.com/illixion/Apparition/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lgg/awesome-ios-sideloading",
-   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -570,7 +540,13 @@
    "url": "https://github.com/moul/pkgman/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "juice094/smart-home-theater",
+   "url": "https://www.python.org/",
+   "slug": "adult",
+   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-29T01:58:50.020Z"
+ "updatedAt": "2026-12-29T15:08:38.203Z"
 }
