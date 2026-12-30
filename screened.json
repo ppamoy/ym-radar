@@ -404,45 +404,63 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Kingdom Rush Frontiers TD",
-   "url": "https://apps.apple.com/us/app/kingdom-rush-frontiers-td/id598581396?uo=4",
-   "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
-  },
-  {
-   "name": "Pretend Piano: Air Instruments",
-   "url": "https://apps.apple.com/us/app/pretend-piano-air-instruments/id6831618502?uo=4",
-   "slug": "apple",
-   "reason": "苹果栏：限免结束（价格回升）"
-  },
-  {
-   "name": "FSDDash",
-   "url": "https://testflight.apple.com/join/14Wk4wF8",
+   "name": "Kingsley: Dungeon Puzzler",
+   "url": "https://testflight.apple.com/join/3XAM7zQd",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "taslord/car-musicfree-folia",
-   "url": "https://github.com/taslord/car-musicfree-folia",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
+   "name": "SwiftFlClash",
+   "url": "https://testflight.apple.com/join/4yP8Jyw5",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "tailor-studio/car-musicfree-folia",
-   "url": "https://github.com/tailor-studio/car-musicfree-folia",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
+   "name": "Prophet - AI for Fun",
+   "url": "https://testflight.apple.com/join/B4a9Dbad",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "keirioriawy1989/freelane",
-   "url": "https://freelane.pages.dev/i",
-   "slug": "service",
+   "name": "Glanceboard: EV Dashboard",
+   "url": "https://testflight.apple.com/join/BWk671ut",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Alcove 3D",
+   "url": "https://testflight.apple.com/join/73VmRRpT",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Call of Duty: Mobile Beta Test",
+   "url": "https://testflight.apple.com/join/7M4pPKqb",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "GioStamp",
+   "url": "https://testflight.apple.com/join/7cxtSHEd",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Memelord: The Meme Folder App",
+   "url": "https://testflight.apple.com/join/9UvnrVpR",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "dido10102013-bit/PS4Emu",
+   "url": "https://github.com/dido10102013-bit/PS4Emu/releases",
+   "slug": "apple",
+   "reason": "连续 3 次验活不通"
+  },
+  {
+   "name": "hotren1977/book-source-editor",
+   "url": "https://github.com/hotren1977/book-source-editor",
+   "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -578,5 +596,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-30T06:04:50.602Z"
+ "updatedAt": "2026-12-30T14:14:51.854Z"
 }
