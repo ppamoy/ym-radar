@@ -1017,7 +1017,7 @@
  },
  "1459520638": {
   "first_free_seen": null,
-  "last_price": 4.99,
+  "last_price": 9.99,
   "last_seen": "2026-12-31",
   "max_price": 9.99,
   "misses": 0,
@@ -1337,7 +1337,7 @@
  },
  "1537060891": {
   "first_free_seen": null,
-  "last_price": 21.99,
+  "last_price": 8.99,
   "last_seen": "2026-12-31",
   "max_price": 22.0,
   "misses": 0,
@@ -1617,7 +1617,7 @@
  },
  "1642601792": {
   "first_free_seen": null,
-  "last_price": 0.99,
+  "last_price": 2.99,
   "last_seen": "2026-12-31",
   "max_price": 2.99,
   "misses": 0,
@@ -2054,6 +2054,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "QQ浏览器-腾讯AI浏览器"
+ },
+ "373454750": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-31",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "随手记Pro"
  },
  "373493387": {
   "first_free_seen": null,
@@ -2518,6 +2526,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Twitch: Live Streaming"
+ },
+ "460494135": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-31",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Watch TNT"
  },
  "461703208": {
   "first_free_seen": null,
@@ -3777,7 +3793,7 @@
  },
  "6748751735": {
   "first_free_seen": null,
-  "last_price": 2.99,
+  "last_price": 4.99,
   "last_seen": "2026-12-31",
   "max_price": 4.99,
   "misses": 0,
@@ -4974,6 +4990,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Teens"
+ },
+ "6836548899": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-31",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "The Loaded Tea Shop"
  },
  "6836822446": {
   "first_free_seen": null,
