@@ -422,54 +422,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Just Smaller: Image Compressor",
-   "url": "https://testflight.apple.com/join/DCrvvcbG",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "2910856811/MusicFree",
-   "url": "https://github.com/2910856811/MusicFree",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "dpacecca/DPTV-Server",
-   "url": "https://github.com/dpacecca/DPTV-Server",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "rafayshhh/calculator",
-   "url": "https://github.com/rafayshhh/calculator/releases",
-   "slug": "app",
-   "reason": "连续 6 次验活不通"
-  },
-  {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
    "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
    "slug": "cfip",
@@ -480,6 +432,18 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "ShrubHub-iOS/ShrubLibrary",
+   "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "lan741/horizon-ios",
+   "url": "https://github.com/lan741/horizon-ios/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
@@ -520,12 +484,6 @@
   {
    "name": "ismaeltechwastaken/KickUnblock",
    "url": "https://github.com/ismaeltechwastaken/KickUnblock/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lan741/horizon-ios",
-   "url": "https://github.com/lan741/horizon-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -572,12 +530,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "ShrubHub-iOS/ShrubLibrary",
-   "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "iPALibrarynet/iPA-Library",
    "url": "https://github.com/iPALibrarynet/iPA-Library/releases",
    "slug": "apple",
@@ -596,5 +548,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-31T23:39:51.423Z"
+ "updatedAt": "2027-01-01T06:33:29.071Z"
 }
