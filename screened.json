@@ -428,69 +428,51 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Balatro",
-   "url": "https://apps.apple.com/us/app/balatro/id6502453075?uo=4",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Kingsley: Dungeon Puzzler",
-   "url": "https://testflight.apple.com/join/3XAM7zQd",
+   "name": "Just Smaller: Image Compressor",
+   "url": "https://testflight.apple.com/join/DCrvvcbG",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "SwiftFlClash",
-   "url": "https://testflight.apple.com/join/4yP8Jyw5",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Prophet - AI for Fun",
-   "url": "https://testflight.apple.com/join/B4a9Dbad",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "Glanceboard: EV Dashboard",
-   "url": "https://testflight.apple.com/join/BWk671ut",
+   "name": "Sip: Books, RSS &amp; Podcasts",
+   "url": "https://testflight.apple.com/join/33MzMYcD",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "liudubin/melody-hub",
-   "url": "https://github.com/liudubin/melody-hub",
-   "slug": "music",
+   "name": "The Drawing App",
+   "url": "https://testflight.apple.com/join/AJVwZbRw",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "6c75636173/AI_Bot_Response",
+   "url": "https://github.com/6c75636173/AI_Bot_Response",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "wio-ki/legadoC-win",
-   "url": "https://github.com/wio-ki/legadoC-win",
-   "slug": "book",
+   "name": "iProgrammera/TVBoxOS_T",
+   "url": "https://github.com/iProgrammera/TVBoxOS_T",
+   "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "xyzjhe/Sorceplayer",
-   "url": "https://github.com/xyzjhe/Sorceplayer",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "aitji/id.thatako.net",
-   "url": "https://thatako.net/subdomain/register",
-   "slug": "domain",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "onlyoyrao999/cfnatddnsgomod-2",
-   "url": "https://github.com/onlyoyrao999/cfnatddnsgomod-2",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "fdbase/android",
-   "url": "https://github.com/fdbase/android/releases",
-   "slug": "app",
+   "name": "Caplet1989/Brokies-AI-Foundry",
+   "url": "https://caplet1989.github.io/Brokies-AI-Foundry/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -620,5 +602,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2027-01-02T05:59:19.092Z"
+ "updatedAt": "2027-01-02T13:40:52.048Z"
 }
