@@ -62,12 +62,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Angel Live - tvOS",
-   "url": "https://testflight.apple.com/join/2oZuwSHJ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "AURIGA: Chariot Racing",
    "url": "https://testflight.apple.com/join/2vZxD2HX",
    "slug": "apple",
@@ -182,12 +176,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Emma’s Library",
-   "url": "https://testflight.apple.com/join/69PadvA5",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "GroupMe",
    "url": "https://testflight.apple.com/join/6CcTotfX",
    "slug": "apple",
@@ -220,6 +208,12 @@
   {
    "name": "DocMate Suite",
    "url": "https://testflight.apple.com/join/6dAXtmt3",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Block Buddies",
+   "url": "https://testflight.apple.com/join/6h7H6UF9",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -416,16 +410,88 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "NPMusic",
-   "url": "https://testflight.apple.com/join/BzeDCYX4",
+   "name": "Pal Again",
+   "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Alcove 3D",
-   "url": "https://testflight.apple.com/join/73VmRRpT",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Balatro",
+   "url": "https://apps.apple.com/us/app/balatro/id6502453075?uo=4",
+   "slug": "apple",
+   "reason": "苹果栏：降价结束（价格回到原价）"
+  },
+  {
+   "name": "Kingsley: Dungeon Puzzler",
+   "url": "https://testflight.apple.com/join/3XAM7zQd",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "SwiftFlClash",
+   "url": "https://testflight.apple.com/join/4yP8Jyw5",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Prophet - AI for Fun",
+   "url": "https://testflight.apple.com/join/B4a9Dbad",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Glanceboard: EV Dashboard",
+   "url": "https://testflight.apple.com/join/BWk671ut",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "liudubin/melody-hub",
+   "url": "https://github.com/liudubin/melody-hub",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "wio-ki/legadoC-win",
+   "url": "https://github.com/wio-ki/legadoC-win",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "xyzjhe/Sorceplayer",
+   "url": "https://github.com/xyzjhe/Sorceplayer",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "aitji/id.thatako.net",
+   "url": "https://thatako.net/subdomain/register",
+   "slug": "domain",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "onlyoyrao999/cfnatddnsgomod-2",
+   "url": "https://github.com/onlyoyrao999/cfnatddnsgomod-2",
+   "slug": "cfip",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "fdbase/android",
+   "url": "https://github.com/fdbase/android/releases",
+   "slug": "app",
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -440,6 +506,12 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
+   "name": "skka3134/TrollStore",
+   "url": "https://github.com/skka3134/TrollStore/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "ShrubHub-iOS/ShrubLibrary",
    "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
    "slug": "apple",
@@ -448,12 +520,6 @@
   {
    "name": "lan741/horizon-ios",
    "url": "https://github.com/lan741/horizon-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "skka3134/TrollStore",
-   "url": "https://github.com/skka3134/TrollStore/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -554,5 +620,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2027-01-01T19:59:25.432Z"
+ "updatedAt": "2027-01-02T05:59:19.092Z"
 }
